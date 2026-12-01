@@ -5,6 +5,7 @@ title: "No AI Slop: A Manifesto"
 categories: [Notes, Thoughts]
 tags: [thoughts]
 ---
+
 _Written by the speakers and attendees of AIE Code Summit 2026_ 
 [slopmanifesto.com](https://www.slopmanifesto.com/)
 
